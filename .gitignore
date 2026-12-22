@@ -1,0 +1,13 @@
+bin/
+obj/
+app/
+.vs/
+*.user
+*.log
+*.pdb
+
+# personal settings
+config.json
+config.json.*
+startmenu-base.txt
+taskbar-state.json
